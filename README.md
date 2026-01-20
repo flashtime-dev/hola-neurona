@@ -19,18 +19,17 @@ Esta aplicación educativa permite experimentar con el cálculo básico de una n
 - Streamlit
 - Imagen de neurona (`data/neurona.webp`)
 
-## Instalación
+## Despliegue en Docker
 
+1. Construye la imagen Docker:
 ```bash
-pip install streamlit
+docker-compose build
 ```
 
-## Uso
-
+2. Ejecuta el contenedor:
 ```bash
-streamlit run src/app.py
+docker-compose up
 ```
-
 Abre tu navegador en `http://localhost:8501` y selecciona el número de entradas que deseas usar.
 
 ## Estructura
@@ -44,5 +43,5 @@ Abre tu navegador en `http://localhost:8501` y selecciona el número de entradas
 ```
 
 ## Autor
-
 © Cristina Vacas López - CPIFP Alan Turing
+
